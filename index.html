@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Document</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="app">
+    <header class="hud">
+      <div class="hud-left">
+        <div class="userline">
+          <span class="label">Player</span>
+          <span id="usernameDisplay" class="value">—</span>
+        </div>
+        <div class="userline">
+          <span class="label">Level</span>
+          <span id="levelDisplay" class="value">1</span>
+        </div>
+      </div>
+      <div class="hud-right">
+        <button id="resetBtn" class="btn subtle">Reset</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="grid" class="grid" aria-label="Trap Maze Grid"></div>
+    </main>
+  </div>
+
+  <div id="nameModal" class="modal show">
+    <div class="modal-card">
+      <h1>Trap Maze</h1>
+      <p>Enter your username to begin</p>
+      <form id="nameForm">
+        <input id="usernameInput" type="text" maxlength="16" placeholder="Username" autocomplete="off" required />
+        <button class="btn primary" type="submit">Start</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="result-card">
+      <h2 id="resultTitle"></h2>
+      <p id="resultSubtitle"></p>
+      <div class="row">
+        <button id="againBtn" class="btn primary">Try Again</button>
+        <button id="continueBtn" class="btn">Next Level</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <audio id="bgMusic" src="2 Minute Timer with Music [ELECTRIC].mp3" preload="auto"></audio>
+  <audio id="winSound" src="level-completed-38833.mp3" preload="auto"></audio>
+  <audio id="loseSound" src="timpani-boing-fail-146292.mp3" preload="auto"></audio>
+  <audio id="clickSound" src="small-rock-break-194553.mp3" preload="auto"></audio>
+
+  <script src="index.js"></script>
+</body>
+</html>
